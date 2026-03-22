@@ -40,32 +40,6 @@ app/
 - FAQ section
 - Course completion certificate flow
 
-## Getting Started
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start development server:
-
-```bash
-npm run dev
-```
-
-Open:
-
-```text
-http://localhost:3000
-```
-
-## Scripts
-
-- `npm run dev` — start local development server
-- `npm run lint` — run ESLint checks
-- `npm run build` — production build + type checks
-- `npm run start` — run production build locally
 
 ## Notes
 
